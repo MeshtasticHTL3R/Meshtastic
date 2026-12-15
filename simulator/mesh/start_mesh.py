@@ -32,8 +32,8 @@ def scenario(nodes, conf, distance=None):
         x = n["x"]
         if distance and i in (2, 3):
             x = (-1 if i == 2 else 1) * distance
-        config[i] = dict(x=x, y=n["y"], z=conf.HM, isRouter=False,
-                         isRepeater=False, isClientMute=bool(distance and i == 0),
+        config[i] = dict(x=x, y=distance * 1.2 if distance and i == 0 else n["y"], z=conf.HM, isRouter=False,
+                         isRepeater=False, isClientMute=False,
                          hopLimit=3, antennaGain=conf.GL, neighborInfo=False)
     return config
 
