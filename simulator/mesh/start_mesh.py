@@ -41,6 +41,7 @@ def scenario(nodes, conf, distance=None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--relay", action="store_true")
+    parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     nodes = load_nodes()
     prepare()
@@ -61,7 +62,14 @@ def main():
             Path("out").mkdir()
             Path("out/nodeConfig.yaml").write_text(yaml.safe_dump(config), encoding="utf8")
             sim = interactive.InteractiveSim(options)
-            interactive.CommandProcessor().cmdloop(sim)
+            if args.check:
+                try:
+                    from check_mesh import check
+                    check(sim, nodes, sg, args.relay)
+                finally:
+                    sim.close_nodes()
+            else:
+                interactive.CommandProcessor().cmdloop(sim)
         finally:
             os.chdir(previous)
 
