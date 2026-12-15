@@ -23,4 +23,4 @@ Die Zustimmung wird nach der Prüfung mit Name und Datum ergänzt. Die Funkcodie
 
 ## 15. Dezember 2026 · H03
 
-Die Raumknoten verwenden die IDs von H05. Node 3 übernimmt den Gateway-Empfang. Das [Funkformat](mesh-netzwerk.md) wurde mit H05 offline geprüft. Der [Live-Test](../simulator/mesh/testprotokoll.md) steht noch aus.
+Die Raumknoten verwenden die IDs von H05. Node 3 übernimmt den Gateway-Empfang. Das [Funkformat](mesh-netzwerk.md) wurde mit H05 offline geprüft. Im [Live-Test](../simulator/mesh/testprotokoll.md) kamen alle sechs Direktnachrichten und beide über Node 1 weitergeleiteten Nachrichten an.
