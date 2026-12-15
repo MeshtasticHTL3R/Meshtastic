@@ -1,6 +1,6 @@
 [
-  {"index": 0, "nodeId": "!00000010", "roomId": "raum-1", "role": "room", "x": 0, "y": 30},
+  {"index": 0, "nodeId": "!00000010", "roomId": "raum-1", "role": "room", "x": 0, "y": 900},
   {"index": 1, "nodeId": "!00000011", "roomId": "raum-2", "role": "room", "x": 0, "y": 0},
-  {"index": 2, "nodeId": "!00000012", "roomId": "raum-3", "role": "room", "x": -40, "y": 0},
-  {"index": 3, "nodeId": "!00000013", "roomId": null, "role": "gateway", "x": 40, "y": 0}
+  {"index": 2, "nodeId": "!00000012", "roomId": "raum-3", "role": "room", "x": -900, "y": 0},
+  {"index": 3, "nodeId": "!00000013", "roomId": null, "role": "gateway", "x": 900, "y": 0}
 ]
