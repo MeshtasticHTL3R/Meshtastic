@@ -1,0 +1,7 @@
+{
+  "rooms": [
+    { "roomId": "raum-1", "name": "Raum 1", "nodeIds": ["!00000010"] },
+    { "roomId": "raum-2", "name": "Raum 2", "nodeIds": ["!00000011"] },
+    { "roomId": "raum-3", "name": "Raum 3", "nodeIds": ["!00000012"] }
+  ]
+}
