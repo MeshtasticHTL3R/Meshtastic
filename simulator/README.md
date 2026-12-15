@@ -59,3 +59,5 @@ das Firmware-Image waren auf dem Rechner bereits vorhanden.
   automatisch entfernt.
 
 Messwerte für die Raum-Nodes erzeugt der [Messwertgenerator (H‑05)](generator/README.md).
+
+[H03 mit drei Raumknoten und Gateway starten](mesh/README.md)

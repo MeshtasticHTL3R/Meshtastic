@@ -54,3 +54,7 @@ Lege projektspezifische Simulator-Dateien in `simulator/` ab. Der offizielle Mes
 
 - [Jira-Projekt Meshtastic](https://topocheckdiplomarbeit.atlassian.net/browse/MES)
 - [H-02 – Docker-Umgebung und Meshtasticator](https://topocheckdiplomarbeit.atlassian.net/browse/MES-38)
+
+## H03 · Virtuelles Mesh
+
+[Start und Tests](simulator/mesh/README.md) · [Topologie](docs/mesh-netzwerk.md)
