@@ -13,7 +13,7 @@ FIRMWARE_IMAGE = (
 )
 
 
-def main():
+def prepare():
     upstream = Path(__file__).resolve().parents[2] / "Meshtasticator"
     entrypoint = upstream / "interactiveSim.py"
     if not entrypoint.is_file():
@@ -33,6 +33,11 @@ def main():
     from lib import interactive
 
     interactive.DEVICE_SIM_DOCKER_IMAGE = FIRMWARE_IMAGE
+    return entrypoint
+
+
+def main():
+    entrypoint = prepare()
     sys.argv = [str(entrypoint), *sys.argv[1:], "-d"]
     runpy.run_path(str(entrypoint), run_name="__main__")
 
