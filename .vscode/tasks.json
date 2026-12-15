@@ -1,0 +1,128 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Demo 01 Messwerte",
+      "type": "process",
+      "command": "${workspaceFolder}/../Meshtasticator/.venv/Scripts/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-u",
+        "simulator/generator/sensor_generator.py",
+        "--count",
+        "1",
+        "--seed",
+        "39"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg"
+        }
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Demo 02 Direktlauf",
+      "type": "process",
+      "command": "${workspaceFolder}/../Meshtasticator/.venv/Scripts/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-u",
+        "simulator/mesh/start_mesh.py",
+        "--check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg"
+        }
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Demo 03 Relay",
+      "type": "process",
+      "command": "${workspaceFolder}/../Meshtasticator/.venv/Scripts/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-u",
+        "simulator/mesh/start_mesh.py",
+        "--relay",
+        "--check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg"
+        }
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Demo 04 Tests",
+      "type": "process",
+      "command": "${workspaceFolder}/../Meshtasticator/.venv/Scripts/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-u",
+        "-m",
+        "pytest",
+        "simulator",
+        "-q"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg"
+        }
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Demo 05 Manuell",
+      "type": "process",
+      "command": "${workspaceFolder}/../Meshtasticator/.venv/Scripts/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-u",
+        "simulator/mesh/start_mesh.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {}
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
